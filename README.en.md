@@ -2,6 +2,8 @@
 
 # Helix Beach OS | Muse空间沙滩皮肤 (Muse space beach skin): a Muse beach theme skin and Muse space playbook
 
+**This is a Muse space template — the full "Muse space beach skin" (Muse空间沙滩皮肤) space-system template set.** It is for people building a personal AI workspace with Muse whose spaces keep multiplying; install it and you get a ready-made playbook: the beach skin, seasonal space mode, collect-or-never-show-again veto, silent success and a calm budget, plus space and prompt templates you can reuse as-is. It belongs to the Muse space beach skin family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > Turn your personal AI workspace into a beach: calm, spacious, low-interruption — your judgment is reserved for what truly matters.
 
 **Helix Beach OS is a Muse space beach skin (Muse空间沙滩皮肤) and a Muse space playbook**: if you are looking for a Muse space skin or a Muse beach theme skin, this beach-themed skin and space-system playbook gives everyday users of Muse and other personal AI agents ready-made space templates, prompt templates, and a way to govern it all. Too many spaces to manage, approvals that wear you down, interfaces that keep turning into admin panels — this method settles them into one beach: in-season spaces stay in the sidebar, dormant ones sink into the library; candidates are only nominated, and you decide with "Collect / Never show again"; reversible actions take effect silently in a single tap.
