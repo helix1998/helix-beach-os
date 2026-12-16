@@ -134,3 +134,7 @@ This is an independent personal project, not affiliated with Meta or the officia
 ---
 
 Created by Tan (@helix1998) — Helix Beach OS
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/helix-beach-os&type=Date)](https://star-history.com/#helix1998/helix-beach-os&Date)
