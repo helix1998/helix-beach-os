@@ -41,7 +41,7 @@ Helix Beach OS is a design method and template set for a personal AI space syste
 
 **Valuable and fun** — this is not a skin image; it is a space-system playbook in real daily use, iterated every day: approvals, seasons, daily series, and two-choice candidates all come with ready templates and examples. Take the method and grow your own version.
 
-**Core promise: AI without the anxiety, with comfort instead** — the heart of this Muse space beach skin (Muse空间沙滩皮肤) is not a new color scheme; it turns using AI from anxiety into comfort. One unified beach-resort style runs through every space — coconut palms, deck chairs, umbrellas, waves, surfboards — so opening your workspace feels like a holiday, not overtime.
+**Core value: AI without the anxiety, with comfort instead** — the heart of this Muse space beach skin (Muse空间沙滩皮肤) is not a new color scheme; it turns using AI from anxiety into comfort. One unified beach-resort style runs through every space — coconut palms, deck chairs, umbrellas, waves, surfboards — so opening your workspace feels like a holiday, not overtime.
 
 **A different virtual character every week, rotating over 7 days** — Monday to Sunday, a different beach character greets you each day, with different outfits, scenes, and props (Monday coconut drink, Tuesday surfing, Wednesday headphones and a Hawaiian shirt, Thursday sunbathing on a deck chair, Friday a beach barbecue, Saturday out at sea, Sunday a hammock nap). Seven days, never the same, and your workspace puts you in a good mood first.
 
