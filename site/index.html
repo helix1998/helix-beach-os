@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helix Beach OS｜Muse 沙滩主题皮肤与空间玩法：个人 AI 工作台模板</title>
+<meta name="description" content="Helix Beach OS：沙滩风主题皮肤与空间系统玩法，为个人 AI 工作台准备的空间模板、提示词模板与治理方法。从容预算、静默成功、二选否定权、季节模式，个人免费使用。">
+<meta name="keywords" content="Muse沙滩主题皮肤,Muse空间玩法,个人AI工作台,沙滩风主题,空间系统模板,提示词模板,个人智能体,beach theme,personal AI workspace,space system template,prompt templates">
+<meta name="author" content="Tan (@helix1998)">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://helix1998.github.io/helix-beach-os/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Helix Beach OS">
+<meta property="og:title" content="Helix Beach OS｜把个人 AI 工作台做成一片沙滩">
+<meta property="og:description" content="沙滩风主题皮肤与空间系统玩法：空间模板、提示词模板与治理方法，个人免费使用。">
+<meta property="og:url" content="https://helix1998.github.io/helix-beach-os/">
+<meta property="og:image" content="https://helix1998.github.io/helix-beach-os/assets/beach-hero.svg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Helix Beach OS｜把个人 AI 工作台做成一片沙滩">
+<meta name="twitter:description" content="沙滩风主题皮肤与空间系统玩法：空间模板、提示词模板与治理方法，个人免费使用。">
+<meta name="twitter:image" content="https://helix1998.github.io/helix-beach-os/assets/beach-hero.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","name":"Helix Beach OS","applicationCategory":"DesignApplication","operatingSystem":"Web","description":"沙滩风主题皮肤与空间系统玩法：为个人 AI 工作台准备的空间模板、提示词模板与治理方法。","url":"https://helix1998.github.io/helix-beach-os/","author":{"@type":"Person","name":"Tan","alternateName":"helix1998"},"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"license":"https://www.gnu.org/licenses/agpl-3.0.html","keywords":"Muse沙滩主题皮肤,个人AI工作台,沙滩风主题,空间系统模板,提示词模板"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Helix Beach OS 是什么？","acceptedAnswer":{"@type":"Answer","text":"一套个人 AI 空间系统的设计方法与模板：沙滩风视觉规范、空间模板、提示词模板，以及从容预算、静默成功、二选否定权、季节模式四条治理原则。"}},
+{"@type":"Question","name":"适合谁用？","acceptedAnswer":{"@type":"Answer","text":"适合空间越建越多、审批越批越累的个人 AI 重度用户，和想把个人系统做成产品的独立开发者。初学者先试点一个空间即可。"}},
+{"@type":"Question","name":"免费吗？","acceptedAnswer":{"@type":"Answer","text":"个人使用免费：代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0。闭源或商业使用需单独购买商业授权。"}},
+{"@type":"Question","name":"空间太多怎么办？","acceptedAnswer":{"@type":"Answer","text":"用季节模式：当季空间留侧边栏，休眠空间沉降到资源库，不删除、不停定时、随时唤醒。"}},
+{"@type":"Question","name":"怎么联系作者？","acceptedAnswer":{"@type":"Answer","text":"作者不公开个人邮箱。日常问题在仓库开议题或参与讨论；商业授权走联系表单（即将开放）。"}}
+]}]}
+</script>
+<style>
+:root{
+  --ink:#12303d; --ink2:#33565f; --cream:#fff8ec; --sand:#f7e8c9;
+  --sea:#0e6b7a; --sea-deep:#0a4a56; --coral:#b23a12; --coral-soft:#fdeee4;
+  --leaf:#2e6b34; --line:#e3d3ae; --card:#fffdf7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--sea-deep)}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* 顶栏 */
+header{position:sticky;top:0;z-index:10;background:rgba(255,248,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;color:var(--ink);text-decoration:none;font-size:18px}
+.logo svg{flex:none}
+.nav nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.nav nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav nav a:hover{background:var(--sand)}
+
+/* 首屏 */
+.hero{padding-top:72px;padding-bottom:40px;text-align:center}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--sea-deep);background:#e2f2f0;border:1px solid #bfe0da;padding:6px 16px;border-radius:999px}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.15;font-weight:900;letter-spacing:.01em;margin:28px auto 18px;max-width:16em}
+h1 .hl{color:var(--sea)}
+.lede{font-size:clamp(17px,2.4vw,21px);color:var(--ink2);max-width:34em;margin:0 auto}
+.cta{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{appearance:none;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:17px;min-height:56px;padding:14px 30px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:transform .15s ease,background .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-primary:hover{background:#96300e}
+.btn-ghost{background:var(--card);color:var(--ink);border:2px solid var(--ink)}
+.btn-ghost:hover{background:var(--sand)}
+.btn[aria-pressed="true"]{background:#d8d2c2;color:#5b5648;border-color:#d8d2c2;cursor:default}
+.btn .spin{width:18px;height:18px;border-radius:50%;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;display:none;animation:rot .7s linear infinite}
+.btn.loading .spin{display:inline-block}
+.btn-ghost .spin{border-color:rgba(18,48,61,.25);border-top-color:var(--ink)}
+footer .btn-ghost .spin{border-color:rgba(255,255,255,.45);border-top-color:#fff}
+@keyframes rot{to{transform:rotate(360deg)}}
+.undo{display:none;margin-top:14px;font-size:15px}
+.undo button{font:inherit;background:none;border:0;color:var(--sea-deep);text-decoration:underline;cursor:pointer;min-height:44px;padding:8px 14px}
+.undo.show{display:block}
+.hero-art{margin:52px auto 0;max-width:960px}
+.hero-art svg{display:block;width:100%;height:auto;border-radius:28px;box-shadow:0 24px 60px rgba(18,48,61,.16)}
+
+/* 区块 */
+section{padding:72px 0}
+section.alt{background:#fdf1d7}
+h2{font-size:clamp(28px,4.4vw,42px);font-weight:900;line-height:1.25;text-align:center}
+.sub{text-align:center;color:var(--ink2);max-width:36em;margin:14px auto 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 26px}
+.card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--coral-soft);margin-bottom:18px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--ink2);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:44px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 26px;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-18px;left:24px;width:40px;height:40px;border-radius:50%;background:var(--sea);color:#fff;font-weight:900;font-size:19px;display:grid;place-items:center}
+.step h3{font-size:20px;margin:10px 0 8px}
+.step p{color:var(--ink2);font-size:16px}
+code{background:#eef3f1;border:1px solid #d7e4de;border-radius:8px;padding:2px 8px;font-size:.92em;color:var(--sea-deep);word-break:break-all}
+
+/* 许可证 */
+.license{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:44px}
+.lic{border-radius:22px;padding:34px 30px}
+.lic.free{background:var(--sea-deep);color:#fff}
+.lic.free p{color:#d7ecec}
+.lic.biz{background:var(--card);border:2px solid var(--coral)}
+.lic.biz p{color:var(--ink2)}
+.lic h3{font-size:23px;margin-bottom:10px}
+.lic ul{margin:16px 0 0 20px}
+.lic li{margin:6px 0}
+.lic .btn{margin-top:24px}
+.lic.free .btn{background:#fff;color:var(--sea-deep)}
+.lic.free .btn[aria-pressed="true"]{background:#9db8b8;color:#24484c}
+
+/* 广告位（预留）：明确标注、虚线框与内容区分，不伪装成内容 */
+.ad-slot{position:relative;border:2px dashed var(--line);border-radius:22px;background:var(--card);padding:30px 28px;text-align:center}
+.ad-tag{position:absolute;top:14px;left:16px;background:var(--coral);color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;padding:3px 10px;border-radius:999px}
+.ad-title{font-size:20px;font-weight:800;color:var(--ink)}
+.ad-desc{color:var(--ink2);font-size:15px;max-width:34em;margin:8px auto 0}
+.ad-slot .btn{margin-top:18px;min-height:48px;padding:10px 24px;font-size:16px}
+.ad-banner{margin:8px auto 0;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ad-card{max-width:720px;margin:44px auto 0}
+.ad-sponsor{margin-top:44px;background:transparent;border-color:#2c4a57}
+.ad-sponsor .ad-title{color:#fff}
+.ad-sponsor .ad-desc{color:#b9cfca}
+.ad-sponsor .btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.ad-sponsor .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.ad-slot .undo{margin-top:10px}
+
+/* 页脚 */
+footer{background:var(--ink);color:#e8f0ee;padding:56px 0 40px;text-align:center}
+footer .big{font-size:clamp(24px,4vw,36px);font-weight:900;color:#fff;line-height:1.35}
+footer p{color:#b9cfca;max-width:40em;margin:16px auto 0;font-size:15px}
+footer .cta{margin-top:28px}
+footer .btn-ghost{background:transparent;color:#fff;border-color:#fff}
+footer .btn-ghost:hover{background:rgba(255,255,255,.12)}
+/* 赞助档位 */
+.tiers{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px auto 0;max-width:760px;list-style:none}
+.tiers li{border:1px solid #2c4a57;border-radius:999px;padding:8px 16px;color:#e8f0ee;font-size:15px;background:rgba(255,255,255,.06)}
+.tiers b{color:#ffd9a8}
+.tier-note{font-size:14px}
+.legal{margin-top:40px;padding-top:24px;border-top:1px solid #2c4a57;font-size:14px;color:#9fb8b2}
+@media (max-width:640px){
+  .hero{padding-top:48px}
+  section{padding:52px 0}
+  .logo{font-size:16px;white-space:nowrap}
+  .nav{gap:6px}
+  .nav nav{flex-wrap:nowrap;gap:0}
+  .nav nav a{padding:10px 6px;font-size:14px;white-space:nowrap}
+  .nav nav a:first-child{display:none}
+  .btn{width:100%;justify-content:center}
+  .cta{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn .spin{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Helix Beach OS 首页">
+      <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0e6b7a"/><path d="M8 30c5-5 11-5 16 0s11 5 16 0" fill="none" stroke="#fff8ec" stroke-width="3.4" stroke-linecap="round"/><path d="M8 20c5-5 11-5 16 0s11 5 16 0" fill="none" stroke="#f2b263" stroke-width="3.4" stroke-linecap="round"/></svg>
+      Helix Beach OS
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#what">是什么</a>
+      <a href="#start">三步开始</a>
+      <a href="#license">许可证</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="eyebrow">沙滩主题皮肤 · 空间玩法 · 开源方法与模板</span>
+    <h1>把个人 AI 工作台<br>做成<span class="hl">一片沙滩</span></h1>
+    <p class="lede">从容、留白、少打扰。每天需要你亲自判断的，只有真正的大事。</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/helix1998/helix-beach-os"><span class="label">在 GitHub 上开始</span></a>
+      <a class="btn btn-ghost" href="#start">先看三步开始</a>
+    </div>
+    <p class="undo" id="undo-hero"><button type="button" data-undo>撤销</button></p>
+
+    <div class="hero-art" role="img" aria-label="沙滩插画：椰树、遮阳伞、躺椅与海浪">
+      <svg viewBox="0 0 960 420" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#bfe6e2"/><stop offset=".65" stop-color="#fdf0d2"/>
+          </linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2a9db0"/><stop offset="1" stop-color="#0e6b7a"/>
+          </linearGradient>
+        </defs>
+        <rect width="960" height="420" fill="url(#sky)"/>
+        <circle cx="800" cy="86" r="46" fill="#f6b352"/>
+        <circle cx="800" cy="86" r="66" fill="#f6b352" opacity=".22"/>
+        <path d="M0 252 Q240 226 480 248 T960 244 V420 H0 Z" fill="url(#sea)"/>
+        <path d="M0 300 Q200 282 420 298 T960 292 V420 H0 Z" fill="#0a4a56" opacity=".35"/>
+        <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".85">
+          <path d="M70 292q26-16 52 0t52 0"/>
+          <path d="M620 322q26-16 52 0t52 0"/>
+          <path d="M360 352q26-16 52 0t52 0"/>
+        </g>
+        <path d="M0 420 Q300 330 620 372 T960 360 V420 Z" fill="#f7e3b4"/>
+        <!-- 椰树 -->
+        <g>
+          <path d="M150 392 Q168 300 196 238" fill="none" stroke="#8a5a33" stroke-width="15" stroke-linecap="round"/>
+          <g fill="none" stroke="#2e7d46" stroke-width="11" stroke-linecap="round">
+            <path d="M196 238 Q150 196 96 204"/>
+            <path d="M196 238 Q190 186 146 166"/>
+            <path d="M196 238 Q228 188 282 188"/>
+            <path d="M196 238 Q252 214 300 236"/>
+            <path d="M196 238 Q168 204 118 176"/>
+          </g>
+          <circle cx="184" cy="248" r="13" fill="#6b4423"/>
+          <circle cx="208" cy="252" r="11" fill="#7d5229"/>
+        </g>
+        <!-- 遮阳伞与躺椅 -->
+        <g>
+          <path d="M560 386 L612 268" stroke="#8a5a33" stroke-width="8" stroke-linecap="round"/>
+          <path d="M492 282 Q612 196 732 282 Q672 258 612 282 Q552 258 492 282 Z" fill="#e4572e"/>
+          <path d="M552 264 Q612 218 672 264 Q642 250 612 264 Q582 250 552 264 Z" fill="#f6b352"/>
+          <g stroke="#12303d" stroke-width="7" stroke-linecap="round" fill="none">
+            <path d="M500 392 L576 392 L604 356"/>
+            <path d="M516 392 L506 410 M566 392 L576 410"/>
+          </g>
+          <path d="M500 392 L576 392 L604 356 L566 344 L528 376 Z" fill="#2a9db0"/>
+        </g>
+        <!-- 冲浪板 -->
+        <g transform="rotate(14 830 350)">
+          <ellipse cx="830" cy="340" rx="26" ry="86" fill="#f2b263"/>
+          <path d="M830 254 V426" stroke="#e4572e" stroke-width="9"/>
+        </g>
+        <!-- 海星 -->
+        <path d="M392 398 l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2 Z" fill="#e4572e"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 广告位 1/3：首屏下横幅（728×90 / 970×250 响应式，空位招租） -->
+  <div class="wrap">
+    <aside class="ad-slot ad-banner" aria-label="广告位招租">
+      <span class="ad-tag">广告</span>
+      <p class="ad-title">广告位招租</p>
+      <p class="ad-desc">面向个人 AI 重度用户与独立开发者。静态展示、人工上线，不加追踪脚本。询价走联系表单（即将开放），或先在仓库开议题。</p>
+      <button class="btn btn-ghost" type="button" data-soon="联系表单即将开放">
+        <span class="spin" aria-hidden="true"></span><span class="label">广告咨询</span>
+      </button>
+      <p class="undo">联系表单开放后更新到这里。<button type="button" data-undo>撤销</button></p>
+    </aside>
+  </div>
+
+  <section id="what">
+    <div class="wrap">
+      <h2>是什么，适合谁</h2>
+      <p class="sub">一套可以搬进你自己工具链的方法：统一的沙滩风视觉、空间季节模式、候选二选否定权、静默成功与从容预算。</p>
+      <div class="grid">
+        <article class="card">
+          <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b23a12" stroke-width="2" stroke-linecap="round"><path d="M2 18c3-3 6-3 10 0s7 3 10 0"/><path d="M2 12c3-3 6-3 10 0s7 3 10 0"/></svg></div>
+          <h3>从容预算</h3>
+          <p>每天亲自判断的大事默认最多 3 件，其余静默排队。红线只拦真危险，不把保护变成负担。</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b23a12" stroke-width="2" stroke-linecap="round"><path d="M4 12h6M14 12h6"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>二选否定权</h3>
+          <p>AI 只提名，你用「收录 / 不再推」等权重二选拍板。被否的记指纹，永不再推。</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b23a12" stroke-width="2" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+          <h3>季节模式</h3>
+          <p>空间太多时当季留侧边栏，休眠沉降不删除、随时唤醒。不靠合并硬砍，不靠序号排队。</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b23a12" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3>静默成功</h3>
+          <p>可逆操作一次点击生效，按钮自己灰化变状态，撤销只留「撤销」二字。不弹窗、不刷屏。</p>
+        </article>
+      </div>
+      <p class="sub" style="margin-top:36px">适合：空间越建越多、审批越批越累的个人 AI 重度用户；想把个人系统做成产品、又不想被流程绑架的独立开发者。</p>
+    </div>
+  </section>
+
+  <section id="start" class="alt">
+    <div class="wrap">
+      <h2>三步开始</h2>
+      <p class="sub">不用换工具，先把原则搬过去，空间一个个长出来。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>读沙滩 VI</h3>
+          <p>先读 <code>docs/beach-vi.md</code>：大留白、一句大字、配色对比、文案不遮按钮。</p>
+        </article>
+        <article class="step">
+          <h3>复制模板</h3>
+          <p>把 <code>templates/</code> 的空间模板与提示词模板复制走，换成你的主题与数据。</p>
+        </article>
+        <article class="step">
+          <h3>参考示例落地</h3>
+          <p>照 <code>examples/</code> 的脱敏示例，先试点一个空间，跑顺了再推广到整套。</p>
+        </article>
+      </div>
+
+      <!-- 广告位 2/3：内容中段卡片（336×280 / 300×250，空位招租） -->
+      <aside class="ad-slot ad-card" aria-label="广告位招租">
+        <span class="ad-tag">广告</span>
+        <p class="ad-title">广告位招租</p>
+        <p class="ad-desc">适合 AI 工具、效率产品与开发者服务。明确标注广告，不伪装成项目内容。询价走联系表单（即将开放），或先在仓库开议题。</p>
+        <button class="btn btn-ghost" type="button" data-soon="联系表单即将开放">
+          <span class="spin" aria-hidden="true"></span><span class="label">广告咨询</span>
+        </button>
+        <p class="undo">联系表单开放后更新到这里。<button type="button" data-undo>撤销</button></p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="license">
+    <div class="wrap">
+      <h2>许可证：免费使用，商用授权</h2>
+      <p class="sub">版权归 Tan (@helix1998) 所有。个人免费，赚钱的路留一条给作者。</p>
+      <div class="license">
+        <article class="lic free">
+          <h3>AGPL-3.0 开源</h3>
+          <p>代码与模板按 GNU AGPL-3.0 发布；文档与自有设计按 CC BY-NC-SA 4.0，非商用、署名、衍生同条款。</p>
+          <ul>
+            <li>个人免费使用、修改、分享</li>
+            <li>保留版权声明与来源</li>
+            <li>衍生与网络服务须同许可证开源</li>
+          </ul>
+          <button class="btn" type="button" data-soon="许可证全文随仓库开放">
+            <span class="spin" aria-hidden="true"></span><span class="label">阅读许可证</span>
+          </button>
+        </article>
+        <article class="lic biz">
+          <h3>商业授权</h3>
+          <p>想把本项目用于闭源产品或商业服务，不想开源你的衍生代码？单独购买商业授权即可。</p>
+          <ul>
+            <li>闭源使用，不触发 AGPL 开源义务</li>
+            <li>范围与价格按使用规模商定</li>
+            <li>通过联系表单私下沟通，不公开邮箱</li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-soon="联系表单即将开放">
+            <span class="spin" aria-hidden="true"></span><span class="label">申请商业授权</span>
+          </button>
+        </article>
+      </div>
+      <p class="undo" id="undo-license" style="text-align:center">入口开放后更新到这里。<button type="button" data-undo>撤销</button></p>
+    </div>
+  </section>
+
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="sub">先说清，再决定要不要搬走。</p>
+      <div class="grid">
+        <article class="card"><h3>这是什么？</h3><p>一套个人 AI 空间系统的设计方法与模板：沙滩风视觉规范、空间模板、提示词模板，以及从容预算、静默成功、二选否定权、季节模式四条治理原则。</p></article>
+        <article class="card"><h3>适合谁？</h3><p>空间越建越多、审批越批越累的个人 AI 重度用户，和想把个人系统做成产品的独立开发者。初学者先试点一个空间即可。</p></article>
+        <article class="card"><h3>免费吗？</h3><p>个人使用免费：代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0。闭源或商业使用需单独购买商业授权。</p></article>
+        <article class="card"><h3>空间太多怎么办？</h3><p>用季节模式：当季空间留侧边栏，休眠空间沉降到资源库，不删除、不停定时、随时唤醒。</p></article>
+        <article class="card"><h3>怎么联系作者？</h3><p>作者不公开个人邮箱。日常问题在仓库开议题或参与讨论；商业授权走联系表单（即将开放）。</p></article>
+        <article class="card"><h3>可以赞助吗？</h3><p>¥1 起一次性支持（爱发电，即将开放）。核心功能不锁，赞助不等于商业授权。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <p class="big">帮到了你？¥1 起，随手请作者喝杯椰子水。</p>
+      <ul class="tiers" aria-label="赞助档位">
+        <li><b>¥1</b> 贝壳</li>
+        <li><b>¥2</b> 海风</li>
+        <li><b>¥3</b> 椰青</li>
+        <li><b>¥5</b> 椰子水</li>
+        <li><b>¥6</b> 遮阳伞</li>
+        <li><b>¥8.8</b> 创始沙滩椅</li>
+        <li><b>¥18.8</b> 创始冲浪板</li>
+      </ul>
+      <p class="tier-note">以一次性支持为主，不用订阅；核心功能不锁，赞助不等于商业授权。</p>
+      <p>日常问题走 GitHub Issues 与 Discussions；赞助与初步商务走爱发电私信（即将开放）；商业授权填联系表单（即将开放），开通前先在仓库开议题。作者不公开个人邮箱与社交账号。</p>
+      <div class="cta">
+        <button class="btn btn-primary" type="button" data-soon="爱发电赞助即将开放">
+          <span class="spin" aria-hidden="true"></span><span class="label">爱发电赞助</span>
+        </button>
+        <button class="btn btn-ghost" type="button" data-soon="联系表单即将开放">
+          <span class="spin" aria-hidden="true"></span><span class="label">联系表单</span>
+        </button>
+        <a class="btn btn-ghost" href="https://github.com/helix1998/helix-beach-os"><span class="label">GitHub</span></a>
+      </div>
+      <p class="undo" id="undo-footer">入口开放后更新到这里。<button type="button" data-undo style="color:#fff">撤销</button></p>
+      <!-- 广告位 3/3：页脚赞助商位（logo 墙 / 728×90，空位招募） -->
+      <aside class="ad-slot ad-sponsor" aria-label="赞助商招募">
+        <span class="ad-tag">广告</span>
+        <p class="ad-title">赞助商招募</p>
+        <p class="ad-desc">成为 Helix Beach OS 的赞助商，logo 展示于此。静态展示、人工上线，不加追踪脚本。询价走联系表单（即将开放），或先在仓库开议题。</p>
+        <button class="btn btn-ghost" type="button" data-soon="联系表单即将开放">
+          <span class="spin" aria-hidden="true"></span><span class="label">赞助咨询</span>
+        </button>
+        <p class="undo">联系表单开放后更新到这里。<button type="button" data-undo style="color:#fff">撤销</button></p>
+      </aside>
+      <p class="legal">Created by Tan (@helix1998) — Helix Beach OS<br>
+      本项目是个人独立项目，与 Meta 及任何 AI 产品官方无关，未获得其背书。文中第三方名称仅用于说明兼容场景，其商标归各自权利方所有。Fork 须改名，不得冒充官方。</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+// 占位入口：点击后按钮自身变状态（转动→灰化已记下），可撤销，不弹窗。
+document.querySelectorAll('[data-soon]').forEach(function(btn){
+  btn.dataset.label = btn.querySelector('.label').textContent;
+  btn.addEventListener('click', function(){
+    if (btn.getAttribute('aria-pressed') === 'true' || btn.classList.contains('loading')) return;
+    btn.classList.add('loading');
+    btn.querySelector('.label').textContent = '记下了…';
+    setTimeout(function(){
+      btn.classList.remove('loading');
+      btn.setAttribute('aria-pressed','true');
+      btn.querySelector('.label').textContent = btn.dataset.soon;
+      var zone = btn.closest('.ad-slot, section, footer, .hero');
+      var undo = zone && zone.querySelector('.undo');
+      if (undo) undo.classList.add('show');
+    }, 650);
+  });
+});
+document.querySelectorAll('[data-undo]').forEach(function(u){
+  u.addEventListener('click', function(){
+    var zone = u.closest('.ad-slot, section, footer, .hero');
+    zone.querySelectorAll('[data-soon][aria-pressed="true"]').forEach(function(btn){
+      btn.removeAttribute('aria-pressed');
+      btn.querySelector('.label').textContent = btn.dataset.label;
+    });
+    u.closest('.undo').classList.remove('show');
+  });
+});
+</script>
+</body>
+</html>

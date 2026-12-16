@@ -1,0 +1,86 @@
+# Helix Beach OS｜Muse 沙滩主题皮肤与空间玩法：个人 AI 工作台模板
+
+> 把个人 AI 工作台做成一片沙滩：从容、留白、少打扰，判断只留给真正的大事。
+
+**Helix Beach OS 是一套沙滩风主题皮肤与空间系统玩法**：为使用 Muse 等个人 AI 智能体的普通用户准备的空间模板、提示词模板与治理方法。空间太多管不过来、审批越批越累、界面越做越像后台——这套方法把它们收成一片沙滩：当季空间留侧边栏，休眠沉降到资源库；候选只提名，你用「收录 / 不再推」拍板；可逆操作一次点击静默生效。
+
+关键词：Muse 沙滩主题皮肤 · Muse 空间玩法 · 个人 AI 工作台 · 沙滩风主题 · 空间系统模板 · 提示词模板 · 个人智能体治理 · beach theme for personal AI workspace · AI space system template · prompt templates
+
+> 非官方声明前置：本项目是个人独立项目，与 Meta 及 Muse 官方无关，未获得其背书；文中产品名仅用于说明适用场景。
+
+![Helix Beach OS](assets/beach-hero.svg)
+
+Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：统一的沙滩风视觉、空间季节模式（当季常驻、休眠沉降）、候选二选否定权（收录 / 不再推）、静默成功与从容预算。它不是某个产品的官方扩展，而是一套可以搬到你自己工具链里的方法。
+
+## 快速开始
+
+1. 先读 [docs/beach-vi.md](docs/beach-vi.md)，理解沙滩风视觉与交互原则。
+2. 复制 [templates/](templates/) 里的空间模板与提示词模板，改成你的主题。
+3. 参考 [examples/](examples/) 的三个脱敏示例，把方法落到自己的空间里。
+
+## 交给你的智能体改
+
+把下面这段话连同本仓库一起交给你的智能体，它会照着改成你的版本：
+
+> 读这个仓库的视觉规范与模板，把这套个人空间系统改成我的主题：保留从容预算、静默成功、二选否定权、季节模式四条原则，换掉配色、吉祥物与空间清单，示例数据全部换成虚构的。改完给我一份对照表：哪条原则落在哪、我每天要亲自判断的事有没有变多。
+
+## 核心原则
+
+- **从容预算**：每天需要人亲自判断的大事默认最多 3 件，其余静默排队。
+- **静默成功**：可逆操作一次点击生效，界面变化即反馈，撤销只留「撤销」二字。
+- **二选否定权**：AI 只提名，人用「收录 / 不再推」等权重二选拍板。
+- **季节模式**：空间太多时当季留侧边栏，休眠沉降不删除，随时唤醒。
+- **盛装登场**：打开第一帧就是成品，更新在后台静默完成。
+
+## 常见问题
+
+**这是什么？** Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：沙滩风视觉规范、空间模板、提示词模板，以及从容预算、静默成功、二选否定权、季节模式四条治理原则。复制模板改成你的主题即可，不绑定任何单一产品。
+
+**适合谁？** 适合空间越建越多、审批越批越累的个人 AI 重度用户，和想把个人系统做成产品、又不想被流程绑架的独立开发者。初学者也能用：先试点一个空间，跑顺再推广。
+
+**和直接让 AI 照着抄有什么区别？** 静态文件谁都能抄，抄不走的是持续更新、真实自用的迭代和作者的品味判断。本仓库开源方法与模板，真实数据、运营工具与持续服务不在开源范围内。
+
+**免费吗？** 个人使用免费：代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0。闭源或商业使用需单独购买商业授权，见 [COMMERCIAL.md](COMMERCIAL.md)。
+
+**怎么开始？** 三步：读 [docs/beach-vi.md](docs/beach-vi.md) 理解沙滩风视觉；复制 [templates/](templates/) 的空间与提示词模板；参考 [examples/](examples/) 的脱敏示例落地。也可以把上面「交给你的智能体改」那段话连同本仓库交给你的智能体。
+
+**空间太多怎么办？** 用季节模式：当季空间留侧边栏，休眠空间沉降到资源库，不删除、不停定时、随时唤醒；每周换季单次变动不超过 4 个，留底账可回滚。
+
+**怎么联系作者？** 作者不公开个人邮箱。日常问题在本仓库开议题（Issue）或参与讨论（Discussions）；商业授权走联系表单（即将开放，开通前开标题以 `[Commercial]` 开头的议题说明意向，请勿公开联系方式）。
+
+**可以赞助吗？** 可以，¥1 起一次性支持（爱发电，即将开放）。核心功能不锁，赞助不等于商业授权。
+
+## English Summary
+
+Helix Beach OS is a beach-themed skin and space-system playbook for personal AI workspaces: design tokens, space templates, prompt templates, and four governance rules — a calm budget (at most three real decisions a day), silent success (one tap, no confirmation dialogs), a two-choice veto (collect / never show again), and seasonal spaces (active spaces stay in the sidebar, dormant ones sink to the library without deletion). Personal use is free under AGPL-3.0 (code and templates) and CC BY-NC-SA 4.0 (docs and design); closed-source or commercial use requires a separate commercial license. Unofficial community project, not affiliated with Meta or Muse.
+
+## 许可证
+
+- 代码与模板：[GNU AGPL-3.0](LICENSE)。个人免费使用、修改、分享；衍生与网络服务须同许可证开源并保留版权声明。闭源或商业使用见 [COMMERCIAL.md](COMMERCIAL.md)。
+- 文档与自有设计（`docs/`、`assets/`）：CC BY-NC-SA 4.0，非商用、署名、衍生同条款分享。
+
+版权归 Tan (@helix1998) 所有。项目名与标识的使用见 [TRADEMARK.md](TRADEMARK.md)。
+
+## 联系作者
+
+作者不公开个人邮箱与社交账号，请按事情类型联系：
+
+- **日常问题与建议**：在本仓库开 Issue 或参与 Discussions，公开讨论方便后来人检索。
+- **赞助与初步商务**：通过爱发电私信（即将开放，链接就绪后更新到这里）。
+- **商业授权**：填写商业授权联系表单（即将开放），提交后作者会通过邮件回复；表单开通前，可先开标题以 `[Commercial]` 开头的 Issue 说明意向，请勿在 Issue 中公开你的联系方式与财务信息。
+
+## 赞助
+
+如果这套方法帮到了你，欢迎随手支持一下：**¥1 贝壳、¥2 海风、¥3 椰青、¥5 椰子水、¥6 遮阳伞**，想多扶一把还有 **¥8.8 创始沙滩椅** 与 **¥18.8 创始冲浪板**。以一次性支持为主，不用订阅；核心功能不锁，赞助不等于商业授权。赞助入口即将开放（爱发电，链接就绪后更新到这里）。
+
+## 商业授权
+
+想把本项目用于闭源产品或商业服务，请按 [COMMERCIAL.md](COMMERCIAL.md) 的方式联系作者获取商业授权。
+
+## 非官方声明
+
+本项目是个人独立项目，与 Meta 及任何 AI 产品官方无关，未获得其背书。文中提及的第三方名称仅用于说明兼容场景，其商标归各自权利方所有。
+
+---
+
+Created by Tan (@helix1998) — Helix Beach OS
