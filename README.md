@@ -1,3 +1,5 @@
+**中文** · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
+
 # Helix Beach OS｜Muse空间沙滩皮肤：Muse沙滩主题皮肤与Muse空间玩法
 
 > 把个人 AI 工作台做成一片沙滩：从容、留白、少打扰，判断只留给真正的大事。

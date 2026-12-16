@@ -18,5 +18,12 @@
 - 仓库内 examples/：三个脱敏示例（每日简报、候选二选、季节模式）。
 - 仓库内 COMMERCIAL.md：商业授权说明。
 
+## 多语版本
+- 中文：仓库 README.md 与项目网页（默认）。
+- English: README.en.md — Muse space beach skin, Muse beach theme skin, Muse space playbook.
+- 한국어: README.ko.md — Muse 공간 해변 스킨, Muse 해변 테마 스킨, Muse 공간 활용법.
+- 日本語: README.ja.md — Museスペース ビーチスキン、Museビーチテーマスキン、Museスペース活用法。
+- 项目网页支持中 / 英 / 韩 / 日四语切换。
+
 ## 关键词
-Muse空间沙滩皮肤、Muse空间皮肤、Muse沙滩主题皮肤、Muse空间玩法、个人 AI 工作台、沙滩风主题、空间系统模板、提示词模板、beach theme for personal AI workspace、AI space system template、prompt templates。
+Muse空间沙滩皮肤、Muse空间皮肤、Muse沙滩主题皮肤、Muse空间玩法、个人 AI 工作台、沙滩风主题、空间系统模板、提示词模板、beach theme for personal AI workspace、AI space system template、prompt templates、Muse space beach skin、Muse beach theme skin、Muse space playbook、Muse 공간 해변 스킨、Muse 해변 테마 스킨、Muse 공간 활용법、개인 AI 워크스페이스、Museスペース ビーチスキン、Museビーチテーマスキン、Museスペース活用法、個人AIワークスペース。
