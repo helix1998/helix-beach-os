@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1000" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect width="1180" height="1000" fill="#fff8ec"/>
+<rect x="40" y="40" width="1100" height="920" rx="48" fill="#fffdf7" stroke="#e3d3ae" stroke-width="3"/>
+<rect x="90" y="90" width="340" height="60" rx="30" fill="#e2f2f0"/>
+<text x="118" y="132" font-size="30" font-weight="700" fill="#0a4a56">示例场景 · 脱敏演示</text>
+<text x="90" y="245" font-size="64" font-weight="900" fill="#12303d">有事起奏，无事退朝</text>
+<text x="90" y="310" font-size="34" fill="#33565f">审批不再刷屏：今天只批真正的大事。</text>
+<rect x="90" y="360" width="1000" height="300" rx="36" fill="#fff" stroke="#e3d3ae" stroke-width="3"/><text x="130" y="440" font-size="38" font-weight="800" fill="#12303d">要决定：新空间先试点还是推广？</text><text x="130" y="500" font-size="33" fill="#33565f">建议先试点一周，看打开累不累。</text><rect x="130" y="530" width="430" height="92" rx="46" fill="#b23a12"/>
+<text x="345" y="590" font-size="36" font-weight="800" fill="#fff" text-anchor="middle">收录</text>
+<rect x="600" y="530" width="450" height="92" rx="46" fill="#fff" stroke="#12303d" stroke-width="4"/>
+<text x="825" y="590" font-size="36" font-weight="800" fill="#12303d" text-anchor="middle">不再推</text><rect x="90" y="700" width="1000" height="170" rx="36" fill="#fff" stroke="#e3d3ae" stroke-width="3"/><text x="130" y="780" font-size="38" font-weight="800" fill="#12303d">其余先放着</text><text x="130" y="840" font-size="32" fill="#33565f">不计数、不催办，逛到再看。点完只留「撤销」。</text></svg>

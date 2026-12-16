@@ -154,6 +154,13 @@ footer .btn-ghost:hover{background:rgba(255,255,255,.12)}
   .btn .spin{animation:none}
   *{transition:none!important}
 }
+
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:44px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.shot img{display:block;width:100%;height:auto;border-radius:14px}
+.shot figcaption{margin-top:14px;color:var(--ink2);font-size:15px}
+.shot figcaption b{color:var(--ink);font-size:17px}
+.sell .card h3{font-size:23px}
 </style>
 </head>
 <body>
@@ -166,6 +173,7 @@ footer .btn-ghost:hover{background:rgba(255,255,255,.12)}
     </a>
     <nav aria-label="页面导航">
       <a href="#what">是什么</a>
+      <a href="#shots">截图</a>
       <a href="#start">三步开始</a>
       <a href="#license">许可证</a>
       <a href="#contact">联系</a>
@@ -283,22 +291,48 @@ footer .btn-ghost:hover{background:rgba(255,255,255,.12)}
     </div>
   </section>
 
-  <section id="start" class="alt">
+
+  <section id="sell">
+    <div class="wrap">
+      <h2>有用、好玩、有价值</h2>
+      <p class="sub">不是一张皮肤图，是一套真实自用、天天迭代的 Muse空间沙滩皮肤与 Muse空间玩法。</p>
+      <div class="grid sell">
+        <article class="card"><h3>有用</h3><p>每天少批奏章：大事最多 3 件，其余静默排队；空间太多用季节模式沉降，不删不丢；候选只提名，你二选拍板。</p></article>
+        <article class="card"><h3>好玩</h3><p>椰树、躺椅、遮阳伞、海浪，打开像度假不像加班；点椰子刷新会转动，点收录按钮立刻灰化，状态变化看得见。</p></article>
+        <article class="card"><h3>有价值有趣</h3><p>审批、季节、每日系列、二选候选都有现成模板和示例。抄走方法，长出你自己的版本。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shots" class="alt">
+    <div class="wrap">
+      <h2>截图示例</h2>
+      <p class="sub">脱敏演示界面，数据均为虚构示例；长这样，用起来就这样。</p>
+      <div class="shots">
+        <figure class="shot"><img src="assets/screenshots/court.svg" alt="有事起奏审批示例界面" loading="lazy"><figcaption><b>有事起奏审批</b><br>待批先给明细与建议，点一次批完；无事退朝。</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/seasonal.svg" alt="季节模式示例界面" loading="lazy"><figcaption><b>季节模式</b><br>当季留侧边栏，休眠沉到资源库，随时唤醒。</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/daily.svg" alt="每日系列示例界面" loading="lazy"><figcaption><b>每日系列</b><br>每天一列，提前建明天空列，打勾即同步。</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/vote.svg" alt="二选候选示例界面" loading="lazy"><figcaption><b>二选候选</b><br>智能体只提名，你用收录 / 不再推拍板。</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
     <div class="wrap">
       <h2>三步开始</h2>
-      <p class="sub">不用换工具，先把原则搬过去，空间一个个长出来。</p>
+      <p class="sub">不用换工具：一句话交给智能体，选一个空间，换上皮肤。</p>
       <div class="steps">
         <article class="step">
-          <h3>读沙滩 VI</h3>
-          <p>先读 <code>docs/beach-vi.md</code>：大留白、一句大字、配色对比、文案不遮按钮。</p>
+          <h3>复制改造提示词</h3>
+          <p>把仓库说明里「交给你的智能体改」那段话，连同本仓库发给你的智能体，它照着改成你的主题。</p>
         </article>
         <article class="step">
-          <h3>复制模板</h3>
-          <p>把 <code>templates/</code> 的空间模板与提示词模板复制走，换成你的主题与数据。</p>
+          <h3>选一个空间试点</h3>
+          <p>从审批、每日系列、二选候选里挑一个最痛的，先跑顺一个，不一次全量铺开。</p>
         </article>
         <article class="step">
-          <h3>参考示例落地</h3>
-          <p>照 <code>examples/</code> 的脱敏示例，先试点一个空间，跑顺了再推广到整套。</p>
+          <h3>换上沙滩皮肤</h3>
+          <p>照 <code>docs/beach-vi.md</code> 套配色与留白，模板在 <code>templates/</code>，示例在 <code>examples/</code>。</p>
         </article>
       </div>
 
