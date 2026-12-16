@@ -10,7 +10,7 @@
 
 > 非公式声明（先に明記）：本プロジェクトは個人の独立プロジェクトであり、Meta および Muse 公式とは関係なく、その推奨・保証を受けたものではありません。本文中の製品名は、適用場面を説明するためだけに使用しています。
 
-![Helix Beach OS](assets/beach-hero.svg)
+![Helix Beach OS](assets/beach-hero.jpg)
 
 Helix Beach OS は、個人AIスペースシステムの設計方法とテンプレートのセットです：統一されたビーチ風ビジュアル、スペースの季節モード（今シーズンは常駐、休眠は沈降）、候補に対する二択の拒否権（採用 / 二度と表示しない）、静かな成功とゆとりの予算。特定製品の公式拡張機能ではなく、自分のツールチェーンに持ち込める方法です。
 
@@ -20,15 +20,15 @@ Helix Beach OS は、個人AIスペースシステムの設計方法とテンプ
 
 | **奏章の承認、一度で済む** | **スペースが多すぎる？季節で沈める** | **毎日一列、そっとチェック** | **気に入らなければ、二度と出さない** |
 |---|---|---|---|
-| ![奏章の承認、一度で済む](assets/screenshots/court.svg) | ![スペースが多すぎる？季節で沈める](assets/screenshots/seasonal.svg) | ![毎日一列、そっとチェック](assets/screenshots/daily.svg) | ![気に入らなければ、二度と出さない](assets/screenshots/vote.svg) |
+| ![奏章の承認、一度で済む](assets/screenshots/court.jpg) | ![スペースが多すぎる？季節で沈める](assets/screenshots/seasonal.jpg) | ![毎日一列、そっとチェック](assets/screenshots/daily.jpg) | ![気に入らなければ、二度と出さない](assets/screenshots/vote.jpg) |
 | 承認待ちには先に詳細と提案を出し、一度クリックすれば完了 | 今シーズンはサイドバーに残し、休眠はライブラリへ沈める | 明日の空列を先に作り、チェックすれば同期される | 提案だけを行い、あなたが二択で決める |
 | **押せば変わる、ポップアップなし** | **ココナッツが回る、更新中** | **良し悪し、どちらも記録** | **称賛も改善も、どちらも数える** |
 |---|---|---|---|
-| ![押せば変わる、ポップアップなし](assets/screenshots/silent.svg) | ![ココナッツが回る、更新中](assets/screenshots/coconut.svg) | ![良し悪し、どちらも記録](assets/screenshots/shell.svg) | ![称賛も改善も、どちらも数える](assets/screenshots/flower.svg) |
+| ![押せば変わる、ポップアップなし](assets/screenshots/silent.jpg) | ![ココナッツが回る、更新中](assets/screenshots/coconut.jpg) | ![良し悪し、どちらも記録](assets/screenshots/shell.jpg) | ![称賛も改善も、どちらも数える](assets/screenshots/flower.jpg) |
 | ボタンがグレーになり、画面そのものがフィードバック | 回転が見え、止まれば完了 | 貝殻の注釈は折りたたまれ画面を占めない | 花と足跡で良し悪しを示す |
 | **三か所、一か所でチェック** | **上位20件だけ見る** | **今日は、一つのことだけ育てる** | **お得情報は、まずゲートを通す** |
 |---|---|---|---|
-| ![三か所、一か所でチェック](assets/screenshots/sync.svg) | ![上位20件だけ見る](assets/screenshots/hot20.svg) | ![今日は、一つのことだけ育てる](assets/screenshots/growth.svg) | ![お得情報は、まずゲートを通す](assets/screenshots/gate.svg) |
+| ![三か所、一か所でチェック](assets/screenshots/sync.jpg) | ![上位20件だけ見る](assets/screenshots/hot20.jpg) | ![今日は、一つのことだけ育てる](assets/screenshots/growth.jpg) | ![お得情報は、まずゲートを通す](assets/screenshots/gate.jpg) |
 | スペース・ボード・ノートが自動で揃う | 前半10件は要点、後半10件は簡潔に | テーマは二択で、まず読者、次に製品 | レッドラインで止め、迷えば承認に回す |
 
 ## 売り：役立つ、楽しい、価値がある

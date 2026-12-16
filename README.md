@@ -10,7 +10,7 @@
 
 > 非官方声明前置：本项目是个人独立项目，与 Meta 及 Muse 官方无关，未获得其背书；文中产品名仅用于说明适用场景。
 
-![Helix Beach OS](assets/beach-hero.svg)
+![Helix Beach OS](assets/beach-hero.jpg)
 
 Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：统一的沙滩风视觉、空间季节模式（当季常驻、休眠沉降）、候选二选否定权（收录 / 不再推）、静默成功与从容预算。它不是某个产品的官方扩展，而是一套可以搬到你自己工具链里的方法。
 
@@ -21,15 +21,15 @@ Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：统一�
 
 | **批奏章，一下就好** | **空间太多？季节沉降** | **每天一列，轻轻打勾** | **不喜欢，就不再推** |
 |---|---|---|---|
-| ![批奏章，一下就好](assets/screenshots/court.svg) | ![空间太多？季节沉降](assets/screenshots/seasonal.svg) | ![每天一列，轻轻打勾](assets/screenshots/daily.svg) | ![不喜欢，就不再推](assets/screenshots/vote.svg) |
+| ![批奏章，一下就好](assets/screenshots/court.jpg) | ![空间太多？季节沉降](assets/screenshots/seasonal.jpg) | ![每天一列，轻轻打勾](assets/screenshots/daily.jpg) | ![不喜欢，就不再推](assets/screenshots/vote.jpg) |
 | 待批先给明细与建议，点一次批完 | 当季留侧边栏，休眠沉资源库 | 提前建明天空列，打勾即同步 | 只提名，你二选拍板 |
 | **点了就变，不弹窗** | **椰子转，更新中** | **好坏，都留痕** | **表扬改进，都计数** |
 |---|---|---|---|
-| ![点了就变，不弹窗](assets/screenshots/silent.svg) | ![椰子转，更新中](assets/screenshots/coconut.svg) | ![好坏，都留痕](assets/screenshots/shell.svg) | ![表扬改进，都计数](assets/screenshots/flower.svg) |
+| ![点了就变，不弹窗](assets/screenshots/silent.jpg) | ![椰子转，更新中](assets/screenshots/coconut.jpg) | ![好坏，都留痕](assets/screenshots/shell.jpg) | ![表扬改进，都计数](assets/screenshots/flower.jpg) |
 | 按钮灰化，界面即反馈 | 转动看得见，停转即完成 | 扇贝批注折叠不占屏 | 鲜花脚印点出好坏 |
 | **三处，一处打勾** | **只看前 20 条** | **今天，只长一件事** | **薅羊毛，先过门禁** |
 |---|---|---|---|
-| ![三处，一处打勾](assets/screenshots/sync.svg) | ![只看前 20 条](assets/screenshots/hot20.svg) | ![今天，只长一件事](assets/screenshots/growth.svg) | ![薅羊毛，先过门禁](assets/screenshots/gate.svg) |
+| ![三处，一处打勾](assets/screenshots/sync.jpg) | ![只看前 20 条](assets/screenshots/hot20.jpg) | ![今天，只长一件事](assets/screenshots/growth.jpg) | ![薅羊毛，先过门禁](assets/screenshots/gate.jpg) |
 | 空间看板笔记自动对齐 | 前十要点，后十精简 | 选题二选，先受众后产品 | 红线拦截，拿不准就审批 |
 
 ## 卖点：有用、好玩、有价值

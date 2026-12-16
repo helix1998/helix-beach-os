@@ -10,7 +10,7 @@
 
 > 비공식 고지를 먼저 밝힙니다: 이 프로젝트는 개인이 독립적으로 만든 프로젝트로, Meta 및 Muse 공식과는 무관하며 그 보증을 받지 않았습니다. 본문의 제품명은 적용 장면을 설명하기 위해서만 사용합니다.
 
-![Helix Beach OS](assets/beach-hero.svg)
+![Helix Beach OS](assets/beach-hero.jpg)
 
 Helix Beach OS는 개인 AI 공간 시스템의 설계 방법과 템플릿입니다. 통일된 해변풍 비주얼, 공간 계절 모드(제철 공간은 상주, 휴면 공간은 가라앉히기), 후보 양자택일 거부권(수집 / 다시 보지 않기), 조용한 성공과 여유 예산으로 이루어져 있습니다. 특정 제품의 공식 확장 기능이 아니라, 당신 자신의 도구 모음에 옮겨 쓸 수 있는 방법입니다.
 
@@ -20,15 +20,15 @@ Helix Beach OS는 개인 AI 공간 시스템의 설계 방법과 템플릿입니
 
 | **결재, 한 번이면 충분** | **공간이 너무 많아요? 계절 가라앉히기** | **매일 한 열, 가볍게 체크** | **싫으면, 다시 보여 주지 않기** |
 |---|---|---|---|
-| ![결재, 한 번이면 충분](assets/screenshots/court.svg) | ![공간이 너무 많아요? 계절 가라앉히기](assets/screenshots/seasonal.svg) | ![매일 한 열, 가볍게 체크](assets/screenshots/daily.svg) | ![싫으면, 다시 보여 주지 않기](assets/screenshots/vote.svg) |
+| ![결재, 한 번이면 충분](assets/screenshots/court.jpg) | ![공간이 너무 많아요? 계절 가라앉히기](assets/screenshots/seasonal.jpg) | ![매일 한 열, 가볍게 체크](assets/screenshots/daily.jpg) | ![싫으면, 다시 보여 주지 않기](assets/screenshots/vote.jpg) |
 | 대기 항목은 먼저 상세와 제안을 주고, 한 번 눌러 결재 완료 | 제철 공간은 사이드바에, 휴면 공간은 자원 라이브러리로 | 내일 빈 열을 미리 만들고, 체크하면 동기화 | 제안만 하고, 결정은 당신의 양자택일 |
 | **누르면 바로 바뀌고, 팝업 없음** | **코코넛이 돌면, 업데이트 중** | **좋고 나쁨, 모두 기록** | **칭찬도 개선도, 모두 카운트** |
 |---|---|---|---|
-| ![누르면 바로 바뀌고, 팝업 없음](assets/screenshots/silent.svg) | ![코코넛이 돌면, 업데이트 중](assets/screenshots/coconut.svg) | ![좋고 나쁨, 모두 기록](assets/screenshots/shell.svg) | ![칭찬도 개선도, 모두 카운트](assets/screenshots/flower.svg) |
+| ![누르면 바로 바뀌고, 팝업 없음](assets/screenshots/silent.jpg) | ![코코넛이 돌면, 업데이트 중](assets/screenshots/coconut.jpg) | ![좋고 나쁨, 모두 기록](assets/screenshots/shell.jpg) | ![칭찬도 개선도, 모두 카운트](assets/screenshots/flower.jpg) |
 | 버튼이 회색으로 변하고, 화면 자체가 피드백 | 도는 모습이 보이고, 멈추면 완료 | 조개 메모는 접혀 있어 화면을 차지하지 않음 | 꽃과 발자국으로 좋고 나쁨을 표시 |
 | **세 곳, 한 곳에서 체크** | **앞의 20개만 보기** | **오늘은, 한 가지만 키우기** | **혜택 챙기기 전, 먼저 관문 통과** |
 |---|---|---|---|
-| ![세 곳, 한 곳에서 체크](assets/screenshots/sync.svg) | ![앞의 20개만 보기](assets/screenshots/hot20.svg) | ![오늘은, 한 가지만 키우기](assets/screenshots/growth.svg) | ![혜택 챙기기 전, 먼저 관문 통과](assets/screenshots/gate.svg) |
+| ![세 곳, 한 곳에서 체크](assets/screenshots/sync.jpg) | ![앞의 20개만 보기](assets/screenshots/hot20.jpg) | ![오늘은, 한 가지만 키우기](assets/screenshots/growth.jpg) | ![혜택 챙기기 전, 먼저 관문 통과](assets/screenshots/gate.jpg) |
 | 공간·보드·노트가 자동으로 정렬 | 앞의 열 개는 요점, 뒤의 열 개는 간결하게 | 주제 선정도 양자택일, 독자가 먼저 제품은 나중 | 레드라인이 막아 주고, 확신이 없으면 결재로 |
 
 ## 강점: 유용하고, 재미있고, 가치 있게

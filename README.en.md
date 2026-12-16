@@ -10,7 +10,7 @@ Keywords: Muse空间沙滩皮肤 · Muse space beach skin · Muse beach theme sk
 
 > Unofficial, up front: this is an independent personal project, not affiliated with Meta or the official Muse product, and not endorsed by them; product names are mentioned only to describe where it applies.
 
-![Helix Beach OS](assets/beach-hero.svg)
+![Helix Beach OS](assets/beach-hero.jpg)
 
 Helix Beach OS is a design method and template set for a personal AI space system: a unified beach look, seasonal spaces (in-season spaces stay put, dormant ones sink away), a two-choice veto for candidates (Collect / Never show again), silent success, and a calm budget. It is not an official extension of any product — it is a method you can carry into your own toolchain.
 
@@ -20,15 +20,15 @@ Helix Beach OS is a design method and template set for a personal AI space syste
 
 | **Approve in one tap** | **Too many spaces? Seasonal sinking** | **One column a day, tick it off** | **Don't like it? Never show again** |
 |---|---|---|---|
-| ![Approve in one tap](assets/screenshots/court.svg) | ![Too many spaces? Seasonal sinking](assets/screenshots/seasonal.svg) | ![One column a day, tick it off](assets/screenshots/daily.svg) | ![Don't like it? Never show again](assets/screenshots/vote.svg) |
+| ![Approve in one tap](assets/screenshots/court.jpg) | ![Too many spaces? Seasonal sinking](assets/screenshots/seasonal.jpg) | ![One column a day, tick it off](assets/screenshots/daily.jpg) | ![Don't like it? Never show again](assets/screenshots/vote.jpg) |
 | Detail and a recommendation first, one tap to decide | In-season stays in the sidebar, dormant sinks to the library | Tomorrow's empty column made ahead, ticking syncs it | It only nominates; you make the two-choice call |
 | **Tap and it changes, no popups** | **The coconut spins: updating** | **Good and bad, both leave a trace** | **Praise and fixes, both counted** |
 |---|---|---|---|
-| ![Tap and it changes, no popups](assets/screenshots/silent.svg) | ![The coconut spins: updating](assets/screenshots/coconut.svg) | ![Good and bad, both leave a trace](assets/screenshots/shell.svg) | ![Praise and fixes, both counted](assets/screenshots/flower.svg) |
+| ![Tap and it changes, no popups](assets/screenshots/silent.jpg) | ![The coconut spins: updating](assets/screenshots/coconut.jpg) | ![Good and bad, both leave a trace](assets/screenshots/shell.jpg) | ![Praise and fixes, both counted](assets/screenshots/flower.jpg) |
 | The button greys out; the interface is the feedback | Spinning you can see; stopped means done | Shell annotations fold away, no screen space wasted | Flowers and footprints mark what works and what doesn't |
 | **Three places, tick once** | **Only the top 20** | **Grow one thing today** | **Deals pass the gate first** |
 |---|---|---|---|
-| ![Three places, tick once](assets/screenshots/sync.svg) | ![Only the top 20](assets/screenshots/hot20.svg) | ![Grow one thing today](assets/screenshots/growth.svg) | ![Deals pass the gate first](assets/screenshots/gate.svg) |
+| ![Three places, tick once](assets/screenshots/sync.jpg) | ![Only the top 20](assets/screenshots/hot20.jpg) | ![Grow one thing today](assets/screenshots/growth.jpg) | ![Deals pass the gate first](assets/screenshots/gate.jpg) |
 | Space, board, and notes align automatically | Top ten with the key points, next ten condensed | Two-choice topics: audience first, product second | Red lines intercept; when unsure, ask for approval |
 
 ## Why it works: useful, playful, valuable
