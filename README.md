@@ -15,11 +15,17 @@ Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：统一�
 
 ## 截图示例
 
-> 手机上长这样：四张竖版示例并列，脱敏演示，数据虚构。
+> 手机上长这样：玩法机制竖版图示并列，脱敏演示，数据虚构。每张一句巧思，不堆字。
 
 | 有事起奏 | 季节模式 | 每日系列 | 二选候选 |
 |---|---|---|---|
 | ![有事起奏手机示例](assets/screenshots/court.svg) | ![季节模式手机示例](assets/screenshots/seasonal.svg) | ![每日系列手机示例](assets/screenshots/daily.svg) | ![二选候选手机示例](assets/screenshots/vote.svg) |
+| 静默成功 | 椰子更新 | 扇贝批注 | 鲜花脚印 |
+|---|---|---|---|
+| ![静默成功手机示例](assets/screenshots/silent.svg) | ![椰子更新手机示例](assets/screenshots/coconut.svg) | ![扇贝批注手机示例](assets/screenshots/shell.svg) | ![鲜花脚印手机示例](assets/screenshots/flower.svg) |
+| 三方同步 | 热门前20 | 首席增长官 | 红线门禁 |
+|---|---|---|---|
+| ![三方同步手机示例](assets/screenshots/sync.svg) | ![热门前20手机示例](assets/screenshots/hot20.svg) | ![首席增长官手机示例](assets/screenshots/growth.svg) | ![红线门禁手机示例](assets/screenshots/gate.svg) |
 
 
 ## 卖点：有用、好玩、有价值

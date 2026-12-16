@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect width="390" height="780" fill="#f7efe0"/><rect x="18" y="14" width="354" height="752" rx="44" fill="#12303d"/>
+<rect x="28" y="24" width="334" height="732" rx="36" fill="#fffaf0"/><rect x="150" y="36" width="90" height="22" rx="11" fill="#12303d"/>
+<circle cx="322" cy="92" r="26" fill="#ffd9a8"/><path d="M28 128 Q110 96 195 122 T362 116 V180 H28Z" fill="#bfe6df"/>
+<text x="52" y="96" font-size="13" letter-spacing="3" fill="#0e7c86">玩法 · 脱敏演示</text>
+<text x="52" y="150" font-size="30" font-weight="800" fill="#12303d">扇贝批注</text>
+<text x="52" y="178" font-size="14" fill="#5b7180">好坏都留痕</text><path d="M195 250 L300 420 Q195 470 90 420Z" fill="#ffd9c2"/><path d="M195 250 L240 440 M195 250 L150 440 M195 250 L195 452" stroke="#e8a87c" stroke-width="6"/><rect x="52" y="500" width="286" height="130" rx="20" fill="#fff" stroke="#eadfc6"/><text x="76" y="542" font-size="16" font-weight="600" fill="#12303d">总评 · 好在哪 · 问题</text><text x="76" y="574" font-size="14" font-weight="400" fill="#5b7180">批注折叠，不占首屏</text>
+<rect x="52" y="706" width="286" height="6" rx="3" fill="#e6d9bd"/></svg>
