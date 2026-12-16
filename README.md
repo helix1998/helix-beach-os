@@ -17,16 +17,18 @@ Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：统一�
 
 > 手机上长这样：玩法机制竖版图示并列，脱敏演示，数据虚构。每张一句巧思，不堆字。
 
-| 有事起奏 | 季节模式 | 每日系列 | 二选候选 |
+| **批奏章，一下就好** | **空间太多？季节沉降** | **每天一列，轻轻打勾** | **不喜欢，就不再推** |
 |---|---|---|---|
-| ![有事起奏手机示例](assets/screenshots/court.svg) | ![季节模式手机示例](assets/screenshots/seasonal.svg) | ![每日系列手机示例](assets/screenshots/daily.svg) | ![二选候选手机示例](assets/screenshots/vote.svg) |
-| 静默成功 | 椰子更新 | 扇贝批注 | 鲜花脚印 |
+| ![批奏章，一下就好](assets/screenshots/court.svg) | ![空间太多？季节沉降](assets/screenshots/seasonal.svg) | ![每天一列，轻轻打勾](assets/screenshots/daily.svg) | ![不喜欢，就不再推](assets/screenshots/vote.svg) |
+| 待批先给明细与建议，点一次批完 | 当季留侧边栏，休眠沉资源库 | 提前建明天空列，打勾即同步 | 只提名，你二选拍板 |
+| **点了就变，不弹窗** | **椰子转，更新中** | **好坏，都留痕** | **表扬改进，都计数** |
 |---|---|---|---|
-| ![静默成功手机示例](assets/screenshots/silent.svg) | ![椰子更新手机示例](assets/screenshots/coconut.svg) | ![扇贝批注手机示例](assets/screenshots/shell.svg) | ![鲜花脚印手机示例](assets/screenshots/flower.svg) |
-| 三方同步 | 热门前20 | 首席增长官 | 红线门禁 |
+| ![点了就变，不弹窗](assets/screenshots/silent.svg) | ![椰子转，更新中](assets/screenshots/coconut.svg) | ![好坏，都留痕](assets/screenshots/shell.svg) | ![表扬改进，都计数](assets/screenshots/flower.svg) |
+| 按钮灰化，界面即反馈 | 转动看得见，停转即完成 | 扇贝批注折叠不占屏 | 鲜花脚印点出好坏 |
+| **三处，一处打勾** | **只看前 20 条** | **今天，只长一件事** | **薅羊毛，先过门禁** |
 |---|---|---|---|
-| ![三方同步手机示例](assets/screenshots/sync.svg) | ![热门前20手机示例](assets/screenshots/hot20.svg) | ![首席增长官手机示例](assets/screenshots/growth.svg) | ![红线门禁手机示例](assets/screenshots/gate.svg) |
-
+| ![三处，一处打勾](assets/screenshots/sync.svg) | ![只看前 20 条](assets/screenshots/hot20.svg) | ![今天，只长一件事](assets/screenshots/growth.svg) | ![薅羊毛，先过门禁](assets/screenshots/gate.svg) |
+| 空间看板笔记自动对齐 | 前十要点，后十精简 | 选题二选，先受众后产品 | 红线拦截，拿不准就审批 |
 
 ## 卖点：有用、好玩、有价值
 
