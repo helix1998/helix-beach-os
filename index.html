@@ -155,7 +155,7 @@ footer .btn-ghost:hover{background:rgba(255,255,255,.12)}
   *{transition:none!important}
 }
 
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:44px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}@media(max-width:760px){.shots{grid-template-columns:repeat(2,1fr)}}
 .shot{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
 .shot img{display:block;width:100%;height:auto;border-radius:14px}
 .shot figcaption{margin-top:14px;color:var(--ink2);font-size:15px}
@@ -307,7 +307,7 @@ footer .btn-ghost:hover{background:rgba(255,255,255,.12)}
   <section id="shots" class="alt">
     <div class="wrap">
       <h2>截图示例</h2>
-      <p class="sub">脱敏演示界面，数据均为虚构示例；长这样，用起来就这样。</p>
+      <p class="sub">手机上长这样：竖版示例并列，脱敏演示，数据虚构。</p>
       <div class="shots">
         <figure class="shot"><img src="assets/screenshots/court.svg" alt="有事起奏审批示例界面" loading="lazy"><figcaption><b>有事起奏审批</b><br>待批先给明细与建议，点一次批完；无事退朝。</figcaption></figure>
         <figure class="shot"><img src="assets/screenshots/seasonal.svg" alt="季节模式示例界面" loading="lazy"><figcaption><b>季节模式</b><br>当季留侧边栏，休眠沉到资源库，随时唤醒。</figcaption></figure>

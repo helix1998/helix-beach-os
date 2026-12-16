@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1000" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
-<rect width="1180" height="1000" fill="#fff8ec"/>
-<rect x="40" y="40" width="1100" height="920" rx="48" fill="#fffdf7" stroke="#e3d3ae" stroke-width="3"/>
-<rect x="90" y="90" width="340" height="60" rx="30" fill="#e2f2f0"/>
-<text x="118" y="132" font-size="30" font-weight="700" fill="#0a4a56">示例场景 · 脱敏演示</text>
-<text x="90" y="245" font-size="64" font-weight="900" fill="#12303d">每日系列</text>
-<text x="90" y="310" font-size="34" fill="#33565f">每天一列，提前建好明天的空列。</text>
-<text x="90" y="410" font-size="40" font-weight="800" fill="#12303d">今天</text><rect x="90" y="450" width="48" height="48" rx="14" fill="#0e6b7a" stroke="#0e6b7a" stroke-width="4"/><text x="114" y="488" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">✓</text><text x="165" y="488" font-size="36" fill="#8a8270">读一页增长书</text><line x1="165" y1="478" x2="381" y2="478" stroke="#8a8270" stroke-width="3"/><rect x="90" y="545" width="48" height="48" rx="14" fill="#0e6b7a" stroke="#0e6b7a" stroke-width="4"/><text x="114" y="583" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">✓</text><text x="165" y="583" font-size="36" fill="#8a8270">写一条选题</text><line x1="165" y1="573" x2="345" y2="573" stroke="#8a8270" stroke-width="3"/><rect x="90" y="640" width="48" height="48" rx="14" fill="#fff" stroke="#0e6b7a" stroke-width="4"/><text x="165" y="678" font-size="36" fill="#12303d">复盘数据</text><text x="620" y="410" font-size="40" font-weight="800" fill="#12303d">明天</text><rect x="620" y="450" width="48" height="48" rx="14" fill="#fff" stroke="#0e6b7a" stroke-width="4"/><text x="695" y="488" font-size="36" fill="#12303d">空白列已就绪</text><rect x="620" y="545" width="48" height="48" rx="14" fill="#fff" stroke="#0e6b7a" stroke-width="4"/><text x="695" y="583" font-size="36" fill="#12303d">想到就往里放</text><text x="90" y="870" font-size="32" fill="#33565f">打勾即同步，界面变化就是反馈。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect width="390" height="780" fill="#f7efe0"/>
+<rect x="18" y="14" width="354" height="752" rx="44" fill="#12303d"/>
+<rect x="28" y="24" width="334" height="732" rx="36" fill="#fffaf0"/>
+<rect x="150" y="36" width="90" height="22" rx="11" fill="#12303d"/>
+<circle cx="322" cy="92" r="26" fill="#ffd9a8"/><path d="M28 128 Q110 96 195 122 T362 116 V180 H28Z" fill="#bfe6df"/>
+<text x="52" y="96" font-size="13" letter-spacing="3" fill="#0e7c86">示例 · 脱敏演示</text>
+<text x="52" y="150" font-size="30" font-weight="800" fill="#12303d">每日系列</text>
+<text x="52" y="178" font-size="14" fill="#5b7180">每天一列，轻轻打勾</text>
+<rect x="52" y="210" width="286" height="220" rx="20" fill="#ffffff" stroke="#eadfc6"/><text x="76" y="250" font-size="13" font-weight="600" fill="#0e7c86">今天</text><text x="76" y="290" font-size="16" font-weight="600" fill="#12303d">☑ 学一个新技巧</text><text x="76" y="330" font-size="16" font-weight="600" fill="#12303d">☑ 看一支长视频</text><text x="76" y="370" font-size="16" font-weight="600" fill="#12303d">☐ 记一条新知</text><rect x="52" y="454" width="286" height="130" rx="20" fill="#ffffff" stroke="#eadfc6"/><text x="76" y="496" font-size="17" font-weight="600" fill="#12303d">明天空列已建好</text><text x="76" y="528" font-size="14" font-weight="400" fill="#5b7180">提前规划，不临时抱佛脚</text><rect x="52" y="620" width="286" height="44" rx="22" fill="#0e7c86"/><text x="195.0" y="648" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">打勾即同步</text>
+<rect x="52" y="706" width="286" height="6" rx="3" fill="#e6d9bd"/>
+</svg>

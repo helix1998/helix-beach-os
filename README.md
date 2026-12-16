@@ -15,13 +15,11 @@ Helix Beach OS 是一套个人 AI 空间系统的设计方法与模板：统一�
 
 ## 截图示例
 
-> 下图为脱敏演示界面，数据均为虚构示例；界面为脱敏示例。
+> 手机上长这样：四张竖版示例并列，脱敏演示，数据虚构。
 
-| 有事起奏审批 | 季节模式 |
-|---|---|
-| ![有事起奏审批示例](assets/screenshots/court.svg) | ![季节模式示例](assets/screenshots/seasonal.svg) |
-| **每日系列** | **二选候选** |
-| ![每日系列示例](assets/screenshots/daily.svg) | ![二选候选示例](assets/screenshots/vote.svg) |
+| 有事起奏 | 季节模式 | 每日系列 | 二选候选 |
+|---|---|---|---|
+| ![有事起奏手机示例](assets/screenshots/court.svg) | ![季节模式手机示例](assets/screenshots/seasonal.svg) | ![每日系列手机示例](assets/screenshots/daily.svg) | ![二选候选手机示例](assets/screenshots/vote.svg) |
 
 
 ## 卖点：有用、好玩、有价值
